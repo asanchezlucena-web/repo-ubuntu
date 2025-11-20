@@ -1,3 +1,3 @@
 # mi primer proyecto
 
-## esto es un subtitulo
+esta es una descripcion de mi primer proyecto con Git.
